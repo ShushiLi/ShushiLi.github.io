@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ShushiLi 的文章</title>
+    <link>https://shushili.github.io/</link>
+    <description>ShushiLi 的个人文章站</description>
+    <language>zh-CN</language>
+    <item>
+      <title>像子弹一样击中白岩松的学者</title>
+      <link>https://shushili.github.io/articles/bai-yansong-scholar.html</link>
+      <guid>https://shushili.github.io/articles/bai-yansong-scholar.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:40:08 GMT</pubDate>
+      <description>读白岩松《痛并快乐着》代序《地平线断想》第十一节：那位学者究竟批评了新闻业什么？</description>
+    </item>
+    <item>
+      <title>开站</title>
+      <link>https://shushili.github.io/articles/welcome.html</link>
+      <guid>https://shushili.github.io/articles/welcome.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:38:14 GMT</pubDate>
+      <description>这个小站今天开通。以后想写的文章，都发在这里。</description>
+    </item>
+  </channel>
+</rss>
